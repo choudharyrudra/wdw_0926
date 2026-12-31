@@ -1,0 +1,36 @@
+
+body {
+    font-family: Arial;
+    background-color: lightgray;
+    text-align: center;
+}
+
+h1 {
+    color: black;
+    margin: 30px;
+}
+
+.container {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background-color: white;
+    width: 200px;
+    padding: 20px;
+    border: 2px solid black;
+    border-radius: 10px;
+}
+
+.card h2 {
+    color: blue;
+}
+
+.card p {
+    color: black;
+}
