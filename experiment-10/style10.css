@@ -1,0 +1,65 @@
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+h1 {
+    text-align: center;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    background: #222;
+    padding: 1rem;
+}
+
+.logo {
+    color: white;
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+.links {
+    display: flex;
+    gap: 1rem;
+}
+
+.links a {
+    display: inline-block;
+    color: white;
+    text-decoration: none;
+    padding: 0.5rem;
+}
+
+.links a:hover {
+    background: #555;
+}
+
+#menu-toggle, .hamburger {
+    display: none;
+}
+
+/* Mobile view */
+@media (max-width: 768px) {
+
+    .hamburger {
+        display: block;
+        color: white;
+        font-size: 1.5rem;
+        cursor: pointer;
+    }
+
+    .links {
+        display: none;
+        width: 100%;
+        flex-direction: column;
+    }
+
+    #menu-toggle:checked ~ .links {
+        display: flex;
+    }
+}
